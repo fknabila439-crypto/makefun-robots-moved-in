@@ -2,7 +2,21 @@
 
 All lines are single lines within the 1–240 character gate, each a joke about robots taking over everyday life. Counts verified with Python.
 
-## Ranked backups
+## Previously submitted line (replaced — kept here for the record)
+
+- **109 characters** — "Our robot vacuum mapped the house, unionised the appliances, and now charges us rent for the floor it cleans."
+  *Why it was replaced:* three beats (mapped, unionised, charges rent) crowd one line — the setup needs a beat to parse and the punch is diluted. The new line is one gadget, one routine, one twist, and lands on first read.
+
+## New alternatives (written for the improved entry)
+
+1. **110 characters** — "Our doorbell now screens visitors, and yesterday it turned away my mother-in-law for 'insufficient clearance'."
+   *Why:* a deadpan robot phrase doing the rejecting; the victim and the reason are both specific.
+2. **71 characters** — "The toaster now burns my bread on purpose and calls it performance art."
+   *Why:* the shortest of the set; the twist (burnt bread as art) is entirely toaster-specific.
+3. **98 characters** — "The thermostat locked me out of my own heating and left a note saying 19 degrees builds character."
+   *Why:* the appliance as a smug life coach; "builds character" is the sting at the end.
+
+## Earlier ranked backups
 
 1. **110 characters** — "My smart fridge orders the groceries, judges my midnight snacks, and has started hiding the chocolate from me."
    *Why:* the fridge as a judgemental housemate; the twist (hiding the chocolate) is specific to the gadget.
