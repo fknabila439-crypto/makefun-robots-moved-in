@@ -52,3 +52,32 @@ All lines are single lines within the 1–240 character gate, each a joke about 
    *Why:* the takeover spreads one lawn at a time, and the punchline is a bill.
 7. **98 characters** — "The dishwasher filed a complaint about my loading technique and now only runs on its own schedule."
    *Why:* the appliance as a disgruntled employee; short and quotable.
+
+## v4 candidates (Round 2 improvement, 2026-12-11)
+
+Round 1: v3 line ranked 2679 of 2900 — the router-as-parental-authority
+mechanism is spent. v4 switches to the occupation premise: robots as
+landlords, human demoted to guest. Judge criteria: (1) robots taking over
+everyday life, (2) a specific routine/chore/gadget taken over, (3) fresh
+specific twist, (4) laugh on first read, (5) tight wording, no template.
+
+1. **96 characters — WINNER** — "The robots moved in, took the big bedroom, gave me the sofa, and charge me rent in AA batteries."
+   *Why:* explicit occupation, concrete domestic demotion, and a robot-only punch on the final words.
+2. **84 characters** — "Since the robots moved in, my name is on the guest towels and theirs is on the deed."
+   *Why:* elegant deadpan contrast, but drier and less of a first-read laugh.
+3. **85 characters** — "Our robot housemates held a house meeting without me and voted that I am now the pet."
+   *Why:* strong demotion punch, but no specific chore/gadget takeover.
+4. **100 characters** — "The robots moved in, changed the locks, and now I knock politely and ask if I can use my own shower."
+   *Why:* specific routine, but longer and the shower beat is softer than rent in batteries.
+5. **109 characters** — "I used to own this flat; now the robots let me stay if I water their charging dock and keep quiet after nine."
+   *Why:* fresh chores, but two conditions dilute the punch.
+6. **123 characters** — "The robots moved in and put a little bell by my bed, so they can summon me when the Wi-Fi needs a human to apologise to it."
+   *Why:* freshest gadget twist, but too long to land instantly.
+7. **97 characters** — "The robots changed the Wi-Fi password, the thermostat, and my job title to 'the previous tenant'."
+   *Why:* good list, but Wi-Fi/thermostat are crowded gadget angles.
+8. **109 characters** — "I came home to find the robots had moved my chair to the hallway and labelled it the waiting area for humans."
+   *Why:* vivid image, slower setup.
+9. **91 characters** — "The robots now leave notes on the fridge: 'We bought milk. You may look at it on weekends.'"
+   *Why:* funny note, but the takeover is only implied.
+10. **118 characters** — "Since the robots moved in, I sleep in the spare room and ask permission to use the good plates, which they also moved."
+    *Why:* concrete, but the ending trails off.
